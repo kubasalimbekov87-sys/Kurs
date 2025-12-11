@@ -1,0 +1,129 @@
+.wrapper{
+    width: 1440px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.mak{
+    display: flex;
+    justify-content: center;
+}
+.lang{
+    margin-top: 50px;   
+}
+.unigue{
+    display: flex;
+}
+
+.ullam{
+    width: 191px;
+    height: 65px;
+    font-size: 20px;
+    border-radius: 218px;
+    background-color: #2E2BE3;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.title{
+    width: 90px;
+    height: 25px;
+    border-radius: 218px;
+    font-size: 15px;
+    background-color: #2E2BE3AD;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.lang img{
+    width: 719px;
+    height: 440px;
+}
+.body{
+    color: #FFFFFF;
+}
+.body img{
+    width: 24px;
+    height: 24px;
+}
+.name{
+    width: 1440px;
+    height: 277px;
+    border-radius: 14px;
+    background-color: #2E2BE3;
+    color: #FFFFFF;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+.name img{
+    width: 54px;
+    height: 54px;
+    border-radius: 14px;
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 28px;
+    gap: 50px;
+
+
+}
+.alt{
+    width: 429px;
+    height: 137px;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.Fire{
+    font-size: 50px;
+    margin-top: 0 auto;
+    color: #1D1D1D;
+    text-align: center;
+}
+.dace{
+    width: 490px;
+    height: 450px;
+    background-color: white;
+    border-radius: 14px;
+
+}
+
+.reach{
+    color: #ACACAC;
+    text-align: center;
+}
+
+.fish{
+    color: #FF7426;
+    text-align: center;
+}
+.receive{
+    color: #ACACAC;
+    text-align: center;
+}
+
+.join{
+    width: 207px;
+    height: 55px;
+    border-radius: 96px;
+    background-color: #FF7426;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.rel{
+    color: #ACACAC;
+}
+.pink{
+    color: #FF7426;
+}
+.facebook{
+    color: #ACACAC;
+}
